@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - ZRC STORE</title>
+    <style>
+        /* --- General Styling --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: #ffffff;
+            /* PENTING: Ganti 'background-image.jpg' dengan path ke gambar latar belakang Anda 
+              (yang ada kupu-kupu, sparkle, dan gelembung)
+            */
+            background-image: url(img/wallpaperflare.com_wallpaper\ \(17\).jpg);
+            background-color: #2a0a3d; /* Warna fallback jika gambar tidak ada */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* --- Header / Navigation Bar --- */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+            /* Gradient seperti di gambar */
+            background: linear-gradient(to right, #6a0dad, #c837c8);
+            width: 100%;
+        }
+
+        header .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #fff;
+            /* Anda bisa ganti ini dengan <img src="logo.png"> di HTML */
+        }
+
+        header .nav-links {
+            list-style: none;
+            display: flex;
+        }
+
+        header .nav-links li {
+            margin-left: 25px;
+        }
+
+        header .nav-links a {
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+            font-size: 1rem;
+            transition: color 0.3s ease;
+        }
+
+        header .nav-links a:hover {
+            color: #ddd;
+        }
+
+        /* --- Login Container --- */
+        .login-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-grow: 1; /* Membuat container ini mengisi sisa ruang */
+            padding: 20px;
+        }
+
+        /* --- Login Form Styling --- */
+        .login-form {
+            width: 400px;
+            max-width: 100%;
+            height: 600px;
+            padding: 40px;
+            /* Efek 'frosted glass' (kaca buram) semi-transparan */
+            background: rgba(0, 0, 0, 0.664);
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            margin-left: 50px;
+        }
+
+        .login-form h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            /* Anda bisa ganti ini dengan <img src="logo-form.png"> di HTML */
+            /* Font & style logo di form sedikit berbeda */
+            font-family: 'Verdana', sans-serif; 
+        }
+
+        .input-group {
+            margin-bottom: 30px;
+            text-align: left;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        .input-group input {
+            width: 100%;
+            height: 20px;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 20px;
+            /* Input field semi-transparan seperti di gambar */
+            background: rgba(82, 81, 81, 0.918);
+            color: #fff;
+            font-size: 1rem;
+        }
+
+        /* Style untuk placeholder text */
+        .input-group input::placeholder {
+            color: #ccc;
+        }
+
+        .options {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+            font-size: 0.9rem;
+            color: #ddd;
+        }
+
+        .options input[type="checkbox"] {
+            margin-right: 10px;
+            color: rgba(82, 81, 81, 0.918);
+        }
+
+        .login-form button {
+            width: 250px;
+            height: 40px;
+            padding: 12px;
+            border: none;
+            border-radius: 20px;
+            background-color: rgba(82, 81, 81, 0.918);
+            color: #fffdfd;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin-bottom: 30px;
+        }
+
+        .login-form button:hover {
+            background-color: #ccc;
+        }
+
+        .forgot-password {
+            font-size: 0.9rem;
+            color: #ddd;
+        }
+
+        .forgot-password a {
+            color: #ff0606; /* Warna merah untuk "Error Password" */
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .forgot-password a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">ZRC STORE</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Top Up</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Register</a></li>
+        </ul>
+    </header>
+
+    <main class="login-container">
+        
+        <form class="login-form">
+            <h2>ZRC STORE</h2> <div class="input-group">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" placeholder="Masukan Username" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Masukan Password" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password"> Confirm Password:</label>
+                <input type="password" id="password" name="password" placeholder="Confirm Password" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Masukan Email Anda" required>
+            </div>
+
+            <div class="options">
+                <input type="checkbox" id="remember" name="remember">
+                <label for="remember">Pastikan sudah benar</label>
+            </div>
+
+            <button type="submit">Daftar Kuy!!!</button>
+
+            <div class="forgot-password">
+                <p>Kamu sudah ada akun? <a href="#">Login</a></p>
+            </div>
+        </form>
+
+    </main>
+
+</body>
+</html>
